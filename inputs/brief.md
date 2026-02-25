@@ -1,0 +1,13 @@
+# YouTube Script Brief
+- Topic: Claude Code 사용법
+- Target audience: 초보자
+- Video length: 13-20 minutes
+- Tone: 친근
+- Key message: 누구나 쉽게 사용할 수 있음
+- Must include:
+  - Mac, Window 설치 방법
+- Must avoid:
+  - 너무 어려운 내용으로 발산하지 않기
+- References (optional):
+  - 링크1
+  - 링크2
